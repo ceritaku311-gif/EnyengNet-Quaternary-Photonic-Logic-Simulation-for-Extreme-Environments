@@ -1,2 +1,2 @@
-# EnyengNet-Quaternary-Photonic-Logic-Simulation-for-Extreme-Environments
-Advanced AI hardware-software co-design using 4-color photonic logic for 12nm fabrication."
+EnyengNet: Quaternary Photonic Logic Simulation for Extreme Environments
+​NOTICE: Commercial use prohibited. All rights reserved. Full architecture and 12nm fabrication blueprints are protected. For licensing and royalty inquiries, contact the author.
